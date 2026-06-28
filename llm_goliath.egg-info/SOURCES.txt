@@ -1,0 +1,8 @@
+llm_goliath.py
+pyproject.toml
+llm_goliath.egg-info/PKG-INFO
+llm_goliath.egg-info/SOURCES.txt
+llm_goliath.egg-info/dependency_links.txt
+llm_goliath.egg-info/entry_points.txt
+llm_goliath.egg-info/requires.txt
+llm_goliath.egg-info/top_level.txt

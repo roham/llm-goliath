@@ -1,0 +1,8 @@
+[project]
+name = "llm-goliath"
+version = "0.1.0"
+description = "llm plugin: Goliath (GLM-5.2-FP8 on Modal 8xB200, 1M) with Modal-Key/Modal-Secret header auth"
+dependencies = ["llm"]
+
+[project.entry-points.llm]
+goliath = "llm_goliath"

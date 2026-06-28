@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: llm-goliath
+Version: 0.1.0
+Summary: llm plugin: Goliath (GLM-5.2-FP8 on Modal 8xB200, 1M) with Modal-Key/Modal-Secret header auth
+Requires-Dist: llm
